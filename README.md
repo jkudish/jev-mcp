@@ -813,6 +813,8 @@ The server sends `POST` requests with `{ model, state, questions }` and requires
 
 One compatibility note: the default model is `jev-latest`, and not every endpoint implements that alias. If calls fail against your endpoint with a client-error status, set `JEV_MCP_MODEL` to the model id your endpoint supports (bare, without a provider prefix like `opencode/`).
 
+Example: [Nace](https://console.nace.ai/docs/integrations/jev-tools) serves Drex at `JEV_API_BASE_URL=https://console.nace.ai/v1/systemone` with `JEV_MCP_MODEL=drex-latest`, and a Nace API key as `JEV_API_KEY`.
+
 ## Also in the family
 
 Need those judgments to drive a real browser? [Jev Browser](https://github.com/jkudish/jev-browser) gives an agent a task and a URL and lets Jev pick the actions: click, type, select, stop. It uses the same judgment style this server exposes. The npm package is [@jkudish/jev-browser](https://www.npmjs.com/package/@jkudish/jev-browser).
